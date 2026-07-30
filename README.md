@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Naitik, a 16-year-old ML engineer from Lucknow, India. As an aspiring ML/AI engineer, I'm passionate about exploring the rapidly evolving world of artificial intelligence and staying updated with the latest model releases and technological advancements.
+I'm Naitik, a 17-year-old ML engineer from Lucknow, India. As an aspiring ML/AI engineer, I'm passionate about exploring the rapidly evolving world of artificial intelligence and staying updated with the latest model releases and technological advancements.
 
 ### Technical Skills:
 - frontend - html, CSS
