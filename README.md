@@ -2,13 +2,13 @@
 
 ### AI/ML Enthusiast • Developer • Game Dev Learner
 
-I'm a student and aspiring AI/ML engineer who enjoys building things,
-experimenting with technology, and turning ideas into working projects.
+I'm a student and aspiring AI/ML engineer interested in building things
+that combine **software, artificial intelligence, and creativity**.
 
-Currently exploring **Artificial Intelligence, Machine Learning, Web Development,
-and Game Development**.
+Currently exploring **AI/ML, game development, backend systems,
+and modern web technologies**.
 
-> `Learn → Build → Break → Fix → Repeat`
+> `Learn → Build → Experiment → Improve`
 
 ---
 
@@ -18,16 +18,17 @@ and Game Development**.
 - 🐍 Building projects with **Python**
 - 🎮 Learning **Game Development with Pygame**
 - 🌐 Learning **JavaScript & Web Development**
-- ⚡ Exploring **FastAPI** for backend development
+- ⚡ Building APIs with **FastAPI**
+- 🧠 Exploring **PyTorch, TensorFlow & scikit-learn**
 - 🗄️ Working with **MySQL**
-- 📚 Learning by building real projects
+- 📚 Learning through real-world projects
 - 🚀 Always experimenting with new ideas
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48"/>
@@ -37,19 +38,33 @@ and Game Development**.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48"/>
 </p>
 
-### 🤖 AI / Data
+`Python` • `Java` • `JavaScript` • `HTML` • `CSS`
+
+---
+
+### 🤖 AI / Machine Learning
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48"/>
 </p>
 
-### 🌐 Backend & Database
+`PyTorch` • `TensorFlow` • `scikit-learn` • `NumPy` • `Pandas` • `Matplotlib`
+
+---
+
+### 🌐 Backend / Database
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48"/>
 </p>
+
+`FastAPI` • `MySQL` • `REST APIs`
+
+---
 
 ### 🎮 Game Development
 
@@ -57,16 +72,18 @@ and Game Development**.
   <img src="https://www.pygame.org/images/logo_lofi.png" width="55"/>
 </p>
 
-`Pygame` • Game Logic • Collision Detection • Game Loops • 2D Game Development
+`Pygame` • Game Loops • Sprites • Collision Detection • 2D Game Development
 
-### 🔧 Tools & Technologies
+---
+
+### 🔧 Tools & Libraries
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48"/>
 </p>
 
-`Git` • `GitHub` • `Markdown` • Python `os` • VS Code
+`Git` • `GitHub` • `Markdown` • `os` • `java.util` • `VS Code`
 
 ---
 
@@ -74,32 +91,44 @@ and Game Development**.
 
 ### 🤖 AI & Machine Learning
 
-Exploring AI/ML concepts and building projects to understand
-how intelligent systems work in practice.
+Exploring machine learning and AI by building projects
+and experimenting with different models, libraries and datasets.
 
 ### 🎮 Game Development
 
-Currently learning game development with **Pygame**,
-including game loops, sprites, collision systems, controls,
-and interactive gameplay.
+Learning game development with **Pygame** and experimenting
+with gameplay systems, game loops, sprites, collisions and mechanics.
 
 ### 🌐 Web & Backend
 
-Learning **JavaScript** and backend development with **FastAPI**
-to build more complete applications.
+Learning **JavaScript** and building backend services
+with **FastAPI** and REST APIs.
 
 ---
 
 ## 📌 Featured Projects
 
-> A collection of projects I'm building while learning and experimenting.
+### 🤖 AI Research Assistant
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| 🤖 AI Research Assistant | AI-powered research assistant | Python |
-| 🚀 SPACE-SHOOTER | 2D space shooter game | Python • Pygame |
-| 🌐 Personal Website | My developer portfolio | HTML • CSS • JavaScript |
-| 🔧 More Coming Soon... | Always building something new | 🚀 |
+AI-powered research assistant for academic research and information discovery.
+
+**Tech:** Python • AI/ML
+
+---
+
+### 🚀 SPACE-SHOOTER
+
+A 2D space shooter game built while learning game development.
+
+**Tech:** Python • Pygame
+
+---
+
+### 🌐 Personal Website
+
+My personal developer portfolio and web experiments.
+
+**Tech:** HTML • CSS • JavaScript
 
 ---
 
@@ -112,7 +141,15 @@ to build more complete applications.
 
 ---
 
-## 🔥 Contribution Streak
+## ⏱️ Hackatime
+
+<p align="center">
+  <img src="HACKATIME_STATS_URL" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nAItiklearn&theme=tokyonight&hide_border=true"/>
@@ -122,9 +159,50 @@ to build more complete applications.
 
 ## 🌱 Currently Learning
 
-```text
-AI / ML             ███████████████░░░░░
-JavaScript          ███████████░░░░░░░░░
-Game Development    ██████████░░░░░░░░░░
-FastAPI             █████████░░░░░░░░░░░
-Backend Development ████████░░░░░░░░░░░░
+| Area | Focus |
+|---|---|
+| 🤖 AI/ML | PyTorch • TensorFlow • scikit-learn |
+| 🌐 Web | JavaScript • HTML • CSS |
+| ⚡ Backend | FastAPI • REST APIs |
+| 🎮 Game Dev | Pygame • Game Mechanics |
+| ☕ Java | Standard Library • `java.util` |
+| 📊 Data | NumPy • Pandas • Matplotlib |
+| 🔧 Tools | Git • GitHub • Markdown |
+
+---
+
+## 🎯 2026 Goals
+
+- 🤖 Build more AI/ML projects
+- 🎮 Create complete games with Pygame
+- 🌐 Become stronger with JavaScript
+- ⚡ Build production-style APIs with FastAPI
+- 🧠 Strengthen my computer science fundamentals
+- 📊 Work more with machine learning and data
+- 🚀 Build and ship more projects
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### `Building • Learning • Experimenting`
+
+⭐ Thanks for visiting my profile!
+
+</p>
