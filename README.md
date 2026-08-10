@@ -1,96 +1,130 @@
-# 👋 Hi, I'm Naitik!
+# 👋 Hey, I'm Naitik
 
-💻 Student & aspiring AI/ML engineer  
-🚀 Interested in Artificial Intelligence, Machine Learning & Software Development  
-🌱 Currently learning and building projects to improve my skills.
+### AI/ML Enthusiast • Developer • Game Dev Learner
+
+I'm a student and aspiring AI/ML engineer who enjoys building things,
+experimenting with technology, and turning ideas into working projects.
+
+Currently exploring **Artificial Intelligence, Machine Learning, Web Development,
+and Game Development**.
+
+> `Learn → Build → Break → Fix → Repeat`
 
 ---
 
-## 🧑‍💻 About Me
+## 🧠 About Me
 
-I'm a student passionate about technology and software development.
-
-I enjoy building projects, experimenting with new technologies,
-and learning how things work under the hood.
-
-- 🔭 Currently working on personal projects
-- 🌱 Learning Machine Learning & AI
-- 💡 Interested in AI, software development and problem solving
-- 🚀 Always building something new
+- 🤖 Exploring **Artificial Intelligence & Machine Learning**
+- 🐍 Building projects with **Python**
+- 🎮 Learning **Game Development with Pygame**
+- 🌐 Learning **JavaScript & Web Development**
+- ⚡ Exploring **FastAPI** for backend development
+- 🗄️ Working with **MySQL**
+- 📚 Learning by building real projects
+- 🚀 Always experimenting with new ideas
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### 💻 Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48"/>
+</p>
 
-### Data & Tools
+### 🤖 AI / Data
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48"/>
+</p>
+
+### 🌐 Backend & Database
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48"/>
+</p>
+
+### 🎮 Game Development
+
+<p>
+  <img src="https://www.pygame.org/images/logo_lofi.png" width="55"/>
+</p>
+
+`Pygame` • Game Logic • Collision Detection • Game Loops • 2D Game Development
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48"/>
+</p>
+
+`Git` • `GitHub` • `Markdown` • Python `os` • VS Code
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 What I'm Building
 
-### 🤖 AI Research Assistant
+### 🤖 AI & Machine Learning
 
-AI-powered research assistant for finding and summarizing academic information.
+Exploring AI/ML concepts and building projects to understand
+how intelligent systems work in practice.
 
-🔗 [View Project](https://github.com/nAItiklearn/ai-research-assistant)
+### 🎮 Game Development
 
-### 🛰️ SPACE-SHOOTER
+Currently learning game development with **Pygame**,
+including game loops, sprites, collision systems, controls,
+and interactive gameplay.
 
-A space shooter game built as a personal project.
+### 🌐 Web & Backend
 
-🔗 [View Project](https://github.com/nAItiklearn/SPACE-SHOOTER)
-
-### 🌐 Personal Website
-
-My personal portfolio website.
-
-🔗 [View Project](https://github.com/nAItiklearn/my-website)
+Learning **JavaScript** and backend development with **FastAPI**
+to build more complete applications.
 
 ---
 
-## 📊 GitHub Stats
+## 📌 Featured Projects
+
+> A collection of projects I'm building while learning and experimenting.
+
+| Project | Description | Tech |
+|--------|-------------|------|
+| 🤖 AI Research Assistant | AI-powered research assistant | Python |
+| 🚀 SPACE-SHOOTER | 2D space shooter game | Python • Pygame |
+| 🌐 Personal Website | My developer portfolio | HTML • CSS • JavaScript |
+| 🔧 More Coming Soon... | Always building something new | 🚀 |
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=nAItiklearn&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nAItiklearn&layout=compact&theme=tokyonight&hide_border=true" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=nAItiklearn&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nAItiklearn&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## 🔥 Contribution Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=nAItiklearn&theme=tokyonight&hide_border=true" />
-
+  <img src="https://streak-stats.demolab.com?user=nAItiklearn&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+## 🌱 Currently Learning
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
----
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+```text
+AI / ML             ███████████████░░░░░
+JavaScript          ███████████░░░░░░░░░
+Game Development    ██████████░░░░░░░░░░
+FastAPI             █████████░░░░░░░░░░░
+Backend Development ████████░░░░░░░░░░░░
