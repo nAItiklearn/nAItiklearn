@@ -144,7 +144,8 @@ My personal developer portfolio and web experiments.
 ## ⏱️ Hackatime
 
 <p align="center">
-  <img src="HACKATIME_STATS_URL" />
+  <img src="<img width="1501" height="687" alt="hacktime" src="https://github.com/user-attachments/assets/705eab1a-8fce-44cc-81b9-20bd99b0d5fd" />
+" />
 </p>
 
 ---
