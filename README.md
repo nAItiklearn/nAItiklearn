@@ -1,16 +1,13 @@
-<p align="center">
-  <img src="./assets/banner.gif" width="100%"/>
-</p>
+<div align="center">
+  <img src="assets/banner.svg" alt="Naitik" width="100%" />
+</div>
 
-<h1 align="center">Hey, I'm Naitik 👋</h1>
-
-<p align="center">
-  <b>AI/ML • Systems • Backend • Game Development</b>
-</p>
+<h3 align="center">AI/ML • Systems • Backend • Game Development</h3>
 
 <p align="center">
-  Student developer building things to understand how software works,
-  from machine learning down to systems and Linux.
+  Student developer interested in AI, software, and understanding what happens under the hood.
+  <br>
+  Currently going deeper into <b>C, Linux, computer systems, and machine learning.</b>
 </p>
 
 <p align="center">
@@ -19,16 +16,7 @@
 
 ---
 
-## 🧠 About
-
-I'm interested in **AI/ML, systems programming, backend development,
-and game development**.
-
-Currently going deeper into **C, Linux, computer systems and machine learning**.
-
----
-
-## 🛠️ Stack
+## 🛠️ Tech
 
 **Languages**
 
@@ -38,15 +26,15 @@ Currently going deeper into **C, Linux, computer systems and machine learning**.
 
 `PyTorch` `scikit-learn` `NumPy` `Pandas` `Matplotlib`
 
-**Backend**
+**Backend / Database**
 
-`FastAPI` `REST APIs` `MySQL`
+`FastAPI` `MySQL`
 
 **Systems**
 
 `Linux` `C` `Git` `GitHub`
 
-**Game Dev**
+**Game Development**
 
 `Pygame`
 
@@ -55,17 +43,17 @@ Currently going deeper into **C, Linux, computer systems and machine learning**.
 ## 🚀 Projects
 
 ### 🤖 AI Research Assistant
-AI-powered research assistant for academic research and information discovery.
+AI-powered research assistant for research and information discovery.
 
 `Python` `AI/ML`
 
 ### 🐇 Rabbit Hole
-A web experiment for discovering unusual topics and exploring interesting ideas.
+A web experiment for discovering unusual topics and interesting ideas.
 
 `HTML` `CSS` `JavaScript`
 
 ### 🧠 Bias Detector
-NLP project exploring potentially biased language in text.
+NLP project for exploring potentially biased language in text.
 
 `Python` `NLP`
 
@@ -76,7 +64,7 @@ NLP project exploring potentially biased language in text.
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nAItiklearn&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
@@ -84,15 +72,15 @@ NLP project exploring potentially biased language in text.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nAItiklearn&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=nAItiklearn&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
 
-## ⏱️ Coding Activity
+## ⏱️ Hackatime
 
 <p align="center">
-  <img src="https://hackatime.hackclub.com/api/v1/users/nAItiklearn/stats" />
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=YOUR_HACKATIME_ID&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats"/>
 </p>
 
 ---
