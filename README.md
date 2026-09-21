@@ -25,7 +25,3 @@
 </p>
 
 ---
-
-<p align="center">
-  <h8>please let me talk to Mr.Jensen Huang for 10 mins 💔</h8>
-</p>
