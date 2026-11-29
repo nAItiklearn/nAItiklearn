@@ -5,9 +5,9 @@
 
 ### Currently
 
-- Learning **C & Linux** and computer fundamentals
-- Building and experimenting with **AI/ML projects**
-- Exploring **game development**
+- Learning **rust**
+- Building and experimenting with **llms**
+- Exploring **hardware**
 
 ---
 
