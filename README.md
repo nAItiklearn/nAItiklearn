@@ -6,8 +6,8 @@
 
 <p align="center"><sub><em>
 I care about software that earns its place on someone’s desktop.<br />
-That has meant building open-source Windows tools, local‑first utilities, NLP applications, and multi‑agent prototypes.<br />
-I like taking a rough idea through implementation, testing, feedback, and another iteration—until it becomes useful.
+That has meant building open-source Windows tools, local first utilities, NLP applications, and multi agent prototypes.<br />
+I like taking a rough idea through implementation, testing, feedback, and another iteration until it becomes useful.
 </em></sub></p>
 
 **[naitik.lol →](https://naitik.lol)**
