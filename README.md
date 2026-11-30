@@ -1,7 +1,7 @@
 # Naitik Sahu
 
 <p align="center">
-  <img width="800" alt="A mountain lake beneath an open sky" src="assets/profile-banner.jpg" />
+  <img width="600" alt="A mountain lake beneath an open sky" src="assets/profile-banner.jpg" />
 </p>
 
 <p align="center"><sub><em>
