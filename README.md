@@ -73,13 +73,6 @@ applied AI & community<br>
       <img src="https://img.shields.io/github/stars/nAItiklearn/bias-detecter-?style=flat-square&label=stars&color=f59e0b" alt="Bias Detector stars" />
       <img src="https://img.shields.io/github/forks/nAItiklearn/bias-detecter-?style=flat-square&label=forks&color=60a5fa" alt="Bias Detector forks" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nAItiklearn/ai-research-assistant"><b>AI Research Assistant</b></a><br />
-      <sub>Multi‑agent research prototype using Gemini 2.5 for parallel paper discovery, ingestion, and synthesis · <a href="https://multi-agent-assist.streamlit.app/">demo</a></sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=focus&message=gemini%20%7C%20mcp%20%7C%20multi‑agent&labelColor=0ea5e9&color=111827" alt="focus Gemini MCP multi‑agent" /><br />
-      <img src="https://img.shields.io/github/stars/nAItiklearn/ai-research-assistant?style=flat-square&label=stars&color=f59e0b" alt="AI Research Assistant stars" />
-      <img src="https://img.shields.io/github/forks/nAItiklearn/ai-research-assistant?style=flat-square&label=forks&color=60a5fa" alt="AI Research Assistant forks" />
-    </td>
   </tr>
 </table>
 
