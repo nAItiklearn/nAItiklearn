@@ -20,9 +20,7 @@ desktop software<br>
 ﹂**dotDock** — an open‑source Windows launcher with a customizable home screen, replacement dock, app library, and AI‑activity notch (nothing‑inspired, not affiliated). Built with TypeScript/Rust/Tauri; Claude Code‑assisted — Naitik directed prompts and debugged/tested it.<br>
 ﹂**Krovi** — 19 everyday desktop tools in one local‑first Windows pill; no account, zero telemetry. Tags: Rust/Tauri/Svelte.<br>
 ﹂**Krova** — free, offline window‑zone manager with stacks, workspaces, hot corners, and focus dimming. Note: some real‑device behavior remains unverified.<br>
-﹂**Windy** — private, local‑first clipboard history for Windows/macOS/Linux; shortcut‑based search and paste; designed to keep clipboard data on‑device. Note: platform‑testing limits apply.<br>
 ﹂**Bias Detector** — Flask/NLP tool built with Python, NLTK, VADER, and NRCLex. Naitik independently authored the analysis logic for loaded wording, sensationalism, absolute claims, urgency, sentiment, and emotion signals; AI helped with CSS and Copilot assisted debugging. It surfaces potential linguistic signals without claiming objective truth.<br>
-﹂**AI Research Assistant** — multi‑agent research prototype for the Kaggle Agents Intensive capstone, using Python, Google Gemini, MCP, and Streamlit. Claude Code‑assisted — Naitik directed prompts and debugged/tested the workflow.
 
 applied AI & community<br>
 ﹂Bias Detector: surfaces potentially loaded language, sentiment and emotion signals; does not determine truth or objective bias.<br>
