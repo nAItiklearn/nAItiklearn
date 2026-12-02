@@ -10,7 +10,7 @@ I got my first laptop when I was in 10th grade. Ever since then, my only regret 
 I like taking a rough idea through implementation, testing, feedback, and another iteration until it becomes useful.
 </em></sub></p>
 
-**[website →](https://naitik.lol)**
+**[more stuff →](https://naitik.lol)**
 
 ---
 
