@@ -5,8 +5,8 @@
 </p>
 
 <p align="center"><sub><em>
-I care about software that earns its place on someone’s desktop.<br />
-That has meant building open source  tools, local first utilities, NLP applications, and multi agent prototypes.<br />
+I got my first laptop when I was in 10th grade. Ever since then, my only regret has been that I wish I had gotten one sooner, because the world of technology is beautiful. It feels as though I was made for it.<br />
+
 I like taking a rough idea through implementation, testing, feedback, and another iteration until it becomes useful.
 </em></sub></p>
 
